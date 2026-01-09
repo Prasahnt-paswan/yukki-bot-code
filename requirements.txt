@@ -1,0 +1,6 @@
+pyrogram
+tgcrypto
+pytgcalls
+python-dotenv
+ffmpeg-python
+numpy
